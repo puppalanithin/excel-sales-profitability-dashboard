@@ -1,6 +1,3 @@
-# excel-sales-profitability-dashboard
-Interactive Sales &amp; Profitability Dashboard built using Microsoft Excel, featuring data analysis, PivotTables, PivotCharts and business insights.
-
 # Sales & Profitability Dashboard | Microsoft Excel
 
 An interactive Sales & Profitability Dashboard built using Microsoft Excel to transform raw sales data into meaningful business insights and support data-driven decision-making.
